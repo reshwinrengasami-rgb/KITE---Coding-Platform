@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+
+* {
+    font-family: "Arimo", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.anchor {
+    color: #616161;
+    margin-right: 20px;
+    font-size: large;
+}
+
+.title-img {
+    width: 75px;
+    height: 75px;
+    transition: width, 1s;
+}
+
+.title-img:hover {
+    width: 100px;
+    height: 100px;
+}
+
+.create-btn, .ideas-btn, .login-btn, .signup-btn{
+    text-decoration: none;
+    color: #2b2b2b;
+    margin-right: 20px;
+    background-color: #069e1f;
+    border: none;
+    cursor: pointer;
+    font-size: large;
+    transition: color 1s ease;
+}
+
+.ideas-btn, .fa-solid.fa-download {
+    background-color: #069e1f;
+    color: rgb(63, 62, 62);
+    padding-right: 600px;
+    border-radius: 5px;
+}
+
+.create-btn:hover, .ideas-btn:hover, .login-btn:hover, .signup-btn:hover{
+    color: #ffffff;
+}
+
+.search-bar {
+    margin-right: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 500px;
+    height: 40px;
+    border: none;
+}
+
+/* .fa-regular.fa-envelope, .fa-regular.fa-folder {
+    color: white;
+    padding: 10px;
+    font-size: x-large;
+    margin-right: 5px;
+    cursor: pointer;
+} */
+
+.fa-solid.fa-download {
+    color: white;
+    padding: 10px;
+    font-size: x-large;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+/* .user-profile {
+    color: white;
+    padding: 10px;
+    font-size: x-large;
+    margin-right: 5px;
+    cursor: pointer;
+} */
+
+.top-bar {
+    background-color: #069e1f;
+    padding: 10px;
+    padding-left: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+}
+
+.start-ad {
+    height: 300px;
+    background-color: #41b354;
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.start-ad a{
+    padding-left: 20px;
+}
